@@ -76,7 +76,7 @@ env = { HTTPS_PROXY = "http://127.0.0.1:7897" }
 | Server | 用途 | 添加示例 |
 |---|---|---|
 | **filesystem**（官方） | 受限目录内读写文件/列目录 | `/mcp add fs npx -y @modelcontextprotocol/server-filesystem ~/Workspace /tmp` |
-| **git** | 仓库状态/diff/log/commit | `/mcp add git uvx mcp-server-git --repository ~/workspace` |
+| **git** | 仓库状态/diff/log/commit | `/mcp add git uvx mcp-server-git --repository ~/workspace-root` |
 
 ### 网页与搜索
 

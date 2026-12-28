@@ -75,7 +75,7 @@
 ```
 
 ```text
-❯ 把 private-workspace 和其它三个项目的 README 标题结构对比一下
+❯ 把 workspace-root 和其它三个项目的 README 标题结构对比一下
 ```
 
 ---
